@@ -1,0 +1,30 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: white;
+    padding: 40px;
+
+}
+
+h1{
+    color: darkblue;
+    margin-top: 15px;
+
+}
+
+ul,
+ol{
+   background: white;
+   padding: 20px;
+   border-radius: 8px;
+   width: 250px;
+   box-shadow: 0 0px 10px black
+}
+
+li{
+    padding: 5px 0;
+}
+
+li:hover {
+    background-color: lightgray;
+    transition: background-color 0.3s;
+}

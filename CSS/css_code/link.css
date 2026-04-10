@@ -1,0 +1,25 @@
+bod{
+    font-family: arial, sans-serif;
+    background-color: white;
+    padding: 40px;
+
+}
+
+    a {
+        display: block;
+        text-decoration: none;
+        color: white;
+        background-color: aqua;
+        padding: 10px 15px;
+        border-radius: 5px;
+        width: 100px;
+    }
+
+    a:hover {
+        background-color: lightblue;
+        transition: background-color 0.3s;
+    }
+
+    a:visited {
+        color: purple;
+    }
