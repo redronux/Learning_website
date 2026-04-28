@@ -3,9 +3,9 @@
 $angka = 8;
 
 if ($angka % 2 == 0) {
-    echo "genap njir";
+    echo "genap ";
 } else {
-    echo "ganjil njir";
+    echo "ganjil";
 }
 
 ?>

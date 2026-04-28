@@ -3,9 +3,9 @@
 $nilai = 80;
 
 if ($nilai >= 75) {
-    echo "alhamdulillah"; 
+    echo "nilai diatas standar"; 
 } else { 
-    echo "njir lah";
+    echo "nilai dibawah standar";
 }
 
 ?>
